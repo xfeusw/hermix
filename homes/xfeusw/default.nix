@@ -10,9 +10,10 @@ let
   zen-browser = inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default;
 
   homeModules = lib.lists.map (x: lib.path.append ../../modules/home x) [
+    "gnome"
     # "haskell"
     "nix"
-    "plasma"
+    # "plasma"
     "rust"
     # "spicetify"
     "starship"

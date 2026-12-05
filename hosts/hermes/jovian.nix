@@ -10,7 +10,7 @@
     steam = {
       enable = true;
       autoStart = true;
-      desktopSession = "plasma";
+      desktopSession = "gnome";
       user = "xfeusw";
     };
     steamos = {
